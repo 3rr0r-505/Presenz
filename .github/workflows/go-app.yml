@@ -22,7 +22,7 @@ permissions:
 
 env:
   APP_NAME: presenz
-  GO_VERSION: "1.26.5"
+  GO_VERSION: "1.26.11"
 
 # ======================================
 # 1️⃣ SECURITY SCAN (Every Commit)

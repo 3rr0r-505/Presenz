@@ -1,6 +1,6 @@
 module github.com/3rr0r-505/Presenz
 
-go 1.26.5
+go 1.26.11
 
 require (
 	golang.org/x/time v0.16.0
